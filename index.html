@@ -1,0 +1,1249 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Énergie des Combustibles Fossiles | Plateforme Éducative Interactive
+    </title>
+    <meta
+      name="description"
+      content="Explorez le monde des combustibles fossiles, leur formation, la consommation mondiale, l'impact environnemental et la transition vers les énergies renouvelables."
+    />
+    <meta
+      name="keywords"
+      content="combustibles fossiles, énergie, charbon, pétrole, gaz naturel, changement climatique, énergie renouvelable, éducation"
+    />
+    <meta
+      property="og:title"
+      content="Énergie des Combustibles Fossiles | Plateforme Éducative Interactive"
+    />
+    <meta
+      property="og:description"
+      content="Explorez le monde des combustibles fossiles, leur formation, la consommation mondiale, l'impact environnemental et la transition vers les énergies renouvelables."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <div
+        class="logo"
+        style="
+          font-weight: 800;
+          font-size: 1.4rem;
+          letter-spacing: -0.5px;
+          background: linear-gradient(
+            90deg,
+            var(--primary-color),
+            var(--secondary-color)
+          );
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+        "
+      >
+        Énergie Fossile
+      </div>
+      <div class="nav-links">
+        <a href="#hero">Accueil</a>
+        <a href="#definition">Origine</a>
+        <a href="#types">Types</a>
+        <a href="#impact">Impact</a>
+        <a href="#transition">Transition</a>
+        <a href="#simulator">Simulateur</a>
+        <a href="#gallery">Galerie</a>
+      </div>
+      <button
+        id="theme-toggle"
+        class="btn"
+        style="padding: 0.6rem 1.2rem; font-size: 0.9rem"
+      >
+        Changer le thème
+      </button>
+    </nav>
+
+    <header id="hero">
+      <canvas id="particles-canvas"></canvas>
+      <div class="hero-content glass fade-in">
+        <h1>L'Énergie des Combustibles Fossiles</h1>
+        <p class="subtitle">
+          Moteur de la civilisation moderne depuis des siècles, mais à quel prix
+          ? Explorez la science complexe, l'impact environnemental profond et
+          l'avenir de l'énergie mondiale à travers une analyse détaillée.
+        </p>
+        <a href="#definition" class="btn">Explorer le Projet</a>
+      </div>
+    </header>
+
+    <section id="definition">
+      <h2 class="fade-in">1. Définition et Origine des Énergies Fossiles</h2>
+      <div
+        class="glass fade-in"
+        style="
+          max-width: 900px;
+          margin: 0 auto;
+          text-align: justify;
+          padding: 2rem;
+          margin-bottom: 3rem;
+        "
+      >
+        <p style="margin-bottom: 1rem; font-size: 1.1rem; opacity: 0.9">
+          Les <strong>énergies fossiles</strong> sont des sources d'énergie non
+          renouvelables issues de la lente décomposition de matières organiques
+          (plantes, plancton, micro-organismes) enfouies sous terre ou sous les
+          océans il y a des dizaines à des centaines de millions d'années.
+        </p>
+        <p style="font-size: 1.1rem; opacity: 0.9">
+          Elles sont qualifiées de "fossiles" car elles proviennent de la
+          fossilisation du vivant. Leur rythme de consommation par l'humanité
+          est des millions de fois plus rapide que leur rythme de formation
+          naturelle, ce qui en fait des ressources épuisables.
+        </p>
+      </div>
+
+      <div
+        class="glass fade-in"
+        style="
+          position: relative;
+          padding-left: 4rem;
+          max-width: 900px;
+          margin: 0 auto;
+        "
+      >
+        <div
+          style="
+            position: absolute;
+            left: 2rem;
+            top: 3rem;
+            bottom: 3rem;
+            width: 4px;
+            background: linear-gradient(
+              to bottom,
+              var(--primary-color),
+              var(--secondary-color),
+              var(--accent-color)
+            );
+            border-radius: 2px;
+          "
+        ></div>
+
+        <div style="margin-bottom: 3rem; position: relative">
+          <div
+            style="
+              position: absolute;
+              left: -2.65rem;
+              width: 24px;
+              height: 24px;
+              border-radius: 50%;
+              background: var(--bg-color);
+              border: 4px solid var(--primary-color);
+              top: 2px;
+              box-shadow: 0 0 15px var(--primary-color);
+            "
+          ></div>
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem">
+            Étape 1 : Accumulation de matière organique
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Durant des périodes géologiques anciennes (ex: le Carbonifère), de
+            vastes forêts marécageuses et des océans riches en plancton
+            recouvraient la Terre. À leur mort, ces organismes se sont déposés
+            au fond des eaux. L'absence d'oxygène a empêché leur décomposition
+            totale, formant d'épaisses couches de matière organique.
+          </p>
+        </div>
+        <div style="margin-bottom: 3rem; position: relative">
+          <div
+            style="
+              position: absolute;
+              left: -2.65rem;
+              width: 24px;
+              height: 24px;
+              border-radius: 50%;
+              background: var(--bg-color);
+              border: 4px solid var(--secondary-color);
+              top: 2px;
+              box-shadow: 0 0 15px var(--secondary-color);
+            "
+          ></div>
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem">
+            Étape 2 : Enfouissement et compression
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Au fil des ères, ces couches ont été ensevelies sous des milliers de
+            mètres de sédiments. Le poids colossal et les mouvements tectoniques
+            ont généré une pression écrasante et une augmentation de la
+            température, chassant l'eau et les gaz volatils.
+          </p>
+        </div>
+        <div style="position: relative">
+          <div
+            style="
+              position: absolute;
+              left: -2.65rem;
+              width: 24px;
+              height: 24px;
+              border-radius: 50%;
+              background: var(--bg-color);
+              border: 4px solid var(--accent-color);
+              top: 2px;
+              box-shadow: 0 0 15px var(--accent-color);
+            "
+          ></div>
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem">
+            Étape 3 : Transformation chimique (Catagenèse)
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Sous l'effet de la chaleur (50°C à 150°C) et de la pression, la
+            matière organique s'est transformée en kérogène, puis les molécules
+            se sont brisées pour former des hydrocarbures : charbon (végétaux
+            terrestres), pétrole et gaz naturel (organismes marins).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="types">
+      <h2 class="fade-in">2. Les Différents Types d'Énergies Fossiles</h2>
+      <div class="grid-3">
+        <div class="card glass fade-in">
+          <div class="card-icon">🛢️</div>
+          <h3 style="margin-bottom: 1rem; font-size: 1.5rem">
+            Pétrole (Or Noir)
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Combustible liquide visqueux, extrait par forage profond puis
+            raffiné (distillation) pour produire essence, diesel, kérosène. Il
+            est aussi la matière première vitale de la pétrochimie (plastiques,
+            solvants, médicaments).
+          </p>
+        </div>
+        <div class="card glass fade-in" style="transition-delay: 0.1s">
+          <div class="card-icon">🔥</div>
+          <h3 style="margin-bottom: 1rem; font-size: 1.5rem">Gaz Naturel</h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Mélange gazeux (surtout du méthane), piégé dans des roches poreuses.
+            Considéré comme un "combustible de transition" car il émet moins de
+            CO2 que le charbon, mais les fuites de méthane sont un puissant gaz
+            à effet de serre.
+          </p>
+        </div>
+        <div class="card glass fade-in" style="transition-delay: 0.2s">
+          <div class="card-icon">⛏️</div>
+          <h3 style="margin-bottom: 1rem; font-size: 1.5rem">Charbon</h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Roche sédimentaire riche en carbone (lignite, houille, anthracite).
+            Moteur de la Révolution Industrielle, il reste majeur pour
+            l'électricité et l'acier, mais c'est le combustible le plus polluant
+            (CO2 et particules fines).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="exploitation">
+      <h2 class="fade-in">3. L'Exploitation dans le Monde</h2>
+      <div class="grid-3">
+        <div class="card glass fade-in">
+          <h3 style="margin-bottom: 1rem; font-size: 1.3rem">
+            Mines de Charbon
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Exploité via des mines souterraines ou d'immenses mines à ciel
+            ouvert, détruisant souvent les écosystèmes locaux. La Chine, l'Inde
+            et les USA sont les plus grands producteurs mondiaux.
+          </p>
+        </div>
+        <div class="card glass fade-in" style="transition-delay: 0.1s">
+          <h3 style="margin-bottom: 1rem; font-size: 1.3rem">
+            Forages Pétroliers
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Extraction terrestre (onshore) ou maritime (offshore). L'industrie
+            s'attaque désormais aux sables bitumineux et aux forages en eaux
+            très profondes. Le Moyen-Orient, les USA et la Russie dominent.
+          </p>
+        </div>
+        <div class="card glass fade-in" style="transition-delay: 0.2s">
+          <h3 style="margin-bottom: 1rem; font-size: 1.3rem">
+            Fracturation Hydraulique
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Pour extraire le gaz de schiste, on injecte de l'eau, du sable et
+            des produits chimiques à très haute pression pour fracturer la
+            roche. Une méthode très controversée pour ses risques de pollution
+            des nappes phréatiques.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="avantages">
+      <h2 class="fade-in">4. Les Avantages des Énergies Fossiles</h2>
+      <div
+        class="glass fade-in"
+        style="
+          max-width: 900px;
+          margin: 0 auto;
+          text-align: justify;
+          padding: 2rem;
+        "
+      >
+        <p style="margin-bottom: 1.5rem; font-size: 1.1rem; opacity: 0.9">
+          Pourquoi notre monde moderne s'est-il bâti sur ces énergies ? Elles
+          possèdent des atouts techniques et économiques indéniables :
+        </p>
+        <ul style="list-style-type: none; padding: 0; display: grid; gap: 1rem">
+          <li style="display: flex; gap: 1rem; align-items: flex-start">
+            <span style="font-size: 1.5rem">⚡</span>
+            <div>
+              <strong>Densité énergétique exceptionnelle :</strong> Une petite
+              quantité libère énormément d'énergie, indispensable pour le
+              transport lourd (avions, navires, camions).
+            </div>
+          </li>
+          <li style="display: flex; gap: 1rem; align-items: flex-start">
+            <span style="font-size: 1.5rem">🎛️</span>
+            <div>
+              <strong>Énergie pilotable :</strong> Contrairement au vent ou au
+              soleil, on peut brûler du gaz ou du charbon à la demande, 24h/24,
+              pour répondre aux pics de consommation électrique.
+            </div>
+          </li>
+          <li style="display: flex; gap: 1rem; align-items: flex-start">
+            <span style="font-size: 1.5rem">🏭</span>
+            <div>
+              <strong>Infrastructures mondiales :</strong> Le monde entier est
+              déjà équipé de pipelines, raffineries, stations-service et
+              centrales thermiques.
+            </div>
+          </li>
+          <li style="display: flex; gap: 1rem; align-items: flex-start">
+            <span style="font-size: 1.5rem">💰</span>
+            <div>
+              <strong>Coût et abondance :</strong> Historiquement peu coûteuses
+              à extraire, elles ont permis le développement économique mondial
+              rapide depuis le 19e siècle.
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="consumption">
+      <h2 class="fade-in">Consommation Énergétique Mondiale</h2>
+      <div class="grid-3">
+        <div
+          class="card glass fade-in text-center"
+          style="
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+          "
+        >
+          <div class="sim-stat">
+            <span class="counter" data-target="175000">0</span>
+          </div>
+          <p style="opacity: 0.8; margin-top: 1rem; font-weight: 500">
+            Consommation Mondiale Totale (TWh)
+          </p>
+        </div>
+        <div
+          class="card glass fade-in text-center"
+          style="
+            transition-delay: 0.1s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+          "
+        >
+          <div class="sim-stat">
+            <span class="counter" data-target="80">0</span>%
+          </div>
+          <p style="opacity: 0.8; margin-top: 1rem; font-weight: 500">
+            Part des Combustibles Fossiles
+          </p>
+        </div>
+        <div
+          class="card glass fade-in text-center"
+          style="
+            transition-delay: 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+          "
+        >
+          <div class="sim-stat">
+            <span class="counter" data-target="37">0</span> Mds
+          </div>
+          <p style="opacity: 0.8; margin-top: 1rem; font-weight: 500">
+            Tonnes de CO2 Émises Annuellement
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact">
+      <h2 class="fade-in">
+        5. Inconvénients, Dangers et Impact Environnemental
+      </h2>
+      <div
+        class="glass fade-in"
+        style="
+          max-width: 900px;
+          margin: 0 auto;
+          text-align: justify;
+          padding: 2rem;
+          margin-bottom: 3rem;
+        "
+      >
+        <p style="font-size: 1.1rem; opacity: 0.9">
+          Malgré leurs avantages, les énergies fossiles font peser des menaces
+          existentielles sur l'humanité et la biosphère. L'impact se mesure à la
+          fois sur la santé publique locale et sur le climat global.
+        </p>
+      </div>
+      <div class="grid-3">
+        <div class="card glass fade-in">
+          <div
+            style="
+              width: 60px;
+              height: 60px;
+              border-radius: 16px;
+              background: rgba(239, 68, 68, 0.1);
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              font-size: 2rem;
+              margin-bottom: 1.5rem;
+            "
+          >
+            🏭
+          </div>
+          <h3 style="color: #ef4444; margin-bottom: 1rem; font-size: 1.4rem">
+            Pollution et Santé Publique
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            La combustion libère des polluants toxiques (SO2, NOx, particules
+            fines). Cela provoque des pluies acides et cause des millions de
+            décès prématurés chaque année en aggravant les maladies
+            respiratoires (asthme) et cardiovasculaires.
+          </p>
+        </div>
+        <div class="card glass fade-in" style="transition-delay: 0.1s">
+          <div
+            style="
+              width: 60px;
+              height: 60px;
+              border-radius: 16px;
+              background: rgba(245, 158, 11, 0.1);
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              font-size: 2rem;
+              margin-bottom: 1.5rem;
+            "
+          >
+            🌪️
+          </div>
+          <h3 style="color: #f59e0b; margin-bottom: 1rem; font-size: 1.4rem">
+            Changement Climatique
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            En relâchant massivement du CO2 et du méthane, nous amplifions
+            l'effet de serre. Ce déséquilibre piège la chaleur, entraînant une
+            multiplication des phénomènes extrêmes : ouragans, vagues de
+            chaleur, sécheresses et inondations.
+          </p>
+        </div>
+        <div class="card glass fade-in" style="transition-delay: 0.2s">
+          <div
+            style="
+              width: 60px;
+              height: 60px;
+              border-radius: 16px;
+              background: rgba(59, 130, 246, 0.1);
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              font-size: 2rem;
+              margin-bottom: 1.5rem;
+            "
+          >
+            🌊
+          </div>
+          <h3 style="color: #3b82f6; margin-bottom: 1rem; font-size: 1.4rem">
+            Destruction des Océans
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Le réchauffement provoque la fonte des glaces et l'élévation du
+            niveau de la mer. De plus, l'absorption d'un quart du CO2 par les
+            océans provoque leur acidification, tuant les récifs coralliens et
+            menaçant toute la chaîne alimentaire marine.
+          </p>
+        </div>
+        <div class="card glass fade-in" style="transition-delay: 0.3s">
+          <div
+            style="
+              width: 60px;
+              height: 60px;
+              border-radius: 16px;
+              background: rgba(16, 185, 129, 0.1);
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              font-size: 2rem;
+              margin-bottom: 1.5rem;
+            "
+          >
+            🛢️
+          </div>
+          <h3 style="color: #10b981; margin-bottom: 1rem; font-size: 1.4rem">
+            Marées Noires et Catastrophes
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            L'extraction et le transport comportent des risques immenses. Les
+            marées noires dévastent les écosystèmes côtiers pour des décennies,
+            tuant oiseaux, poissons et mammifères marins.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison">
+      <h2 class="fade-in">Énergies Fossiles vs Renouvelables</h2>
+      <div class="glass fade-in" style="max-width: 900px; margin: 0 auto">
+        <p
+          style="
+            margin-bottom: 3rem;
+            text-align: center;
+            font-size: 1.1rem;
+            opacity: 0.8;
+          "
+        >
+          Comparaison des émissions de CO2 par kWh d'électricité produite
+          (Analyse du cycle de vie).
+        </p>
+
+        <div style="margin-bottom: 2rem">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-bottom: 0.8rem;
+              font-weight: 600;
+            "
+          >
+            <span>Charbon (Fossile)</span>
+            <span style="color: #ef4444">820g CO2/kWh</span>
+          </div>
+          <div
+            style="
+              width: 100%;
+              height: 28px;
+              background: var(--glass-border);
+              border-radius: 14px;
+              overflow: hidden;
+              box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+            "
+          >
+            <div
+              style="
+                width: 82%;
+                height: 100%;
+                background: linear-gradient(90deg, #b91c1c, #ef4444);
+                border-radius: 14px;
+                box-shadow: 0 0 10px rgba(239, 68, 68, 0.5);
+              "
+            ></div>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 2rem">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-bottom: 0.8rem;
+              font-weight: 600;
+            "
+          >
+            <span>Gaz Naturel (Fossile)</span>
+            <span style="color: #f59e0b">490g CO2/kWh</span>
+          </div>
+          <div
+            style="
+              width: 100%;
+              height: 28px;
+              background: var(--glass-border);
+              border-radius: 14px;
+              overflow: hidden;
+              box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+            "
+          >
+            <div
+              style="
+                width: 49%;
+                height: 100%;
+                background: linear-gradient(90deg, #d97706, #f59e0b);
+                border-radius: 14px;
+                box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
+              "
+            ></div>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 2rem">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-bottom: 0.8rem;
+              font-weight: 600;
+            "
+          >
+            <span>Solaire (Renouvelable)</span>
+            <span style="color: #10b981">41g CO2/kWh</span>
+          </div>
+          <div
+            style="
+              width: 100%;
+              height: 28px;
+              background: var(--glass-border);
+              border-radius: 14px;
+              overflow: hidden;
+              box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+            "
+          >
+            <div
+              style="
+                width: 4%;
+                height: 100%;
+                background: linear-gradient(90deg, #059669, #10b981);
+                border-radius: 14px;
+                box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+              "
+            ></div>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 1rem">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-bottom: 0.8rem;
+              font-weight: 600;
+            "
+          >
+            <span>Éolien (Renouvelable)</span>
+            <span style="color: #3b82f6">11g CO2/kWh</span>
+          </div>
+          <div
+            style="
+              width: 100%;
+              height: 28px;
+              background: var(--glass-border);
+              border-radius: 14px;
+              overflow: hidden;
+              box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+            "
+          >
+            <div
+              style="
+                width: 1%;
+                height: 100%;
+                background: linear-gradient(90deg, #2563eb, #3b82f6);
+                border-radius: 14px;
+                box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="geopolitics">
+      <h2 class="fade-in">
+        6. Dépendance Mondiale et Réserves : Vont-elles disparaître ?
+      </h2>
+      <div
+        class="glass fade-in"
+        style="
+          max-width: 900px;
+          margin: 0 auto;
+          text-align: justify;
+          padding: 2rem;
+        "
+      >
+        <p style="margin-bottom: 1.5rem; opacity: 0.9; font-size: 1.1rem">
+          <strong>La dépendance mondiale :</strong> Aujourd'hui encore, plus de
+          80% de l'énergie primaire consommée dans le monde provient des
+          énergies fossiles. Cette addiction a façonné la géopolitique moderne.
+          Les réserves étant concentrées dans quelques régions (Moyen-Orient,
+          Russie, Amérique du Nord), ces nations détiennent un pouvoir
+          stratégique immense, souvent à l'origine de conflits, de guerres et de
+          chocs économiques.
+        </p>
+        <p style="opacity: 0.9; font-size: 1.1rem">
+          <strong>Les réserves vont-elles disparaître ?</strong> Oui, car ce
+          sont des stocks finis. Cependant, la fin n'est pas pour demain. Si le
+          pétrole et le gaz conventionnels (faciles à extraire) déclinent,
+          l'industrie s'est tournée vers des hydrocarbures non conventionnels
+          (gaz de schiste, sables bitumineux) repoussant la date d'épuisement à
+          plusieurs décennies. Le charbon, lui, abonde encore pour plus d'un
+          siècle. Le véritable défi n'est donc pas l'épuisement géologique des
+          réserves, mais le fait que
+          <em
+            >nous ne pouvons pas nous permettre de brûler les réserves
+            restantes</em
+          >
+          si nous voulons garder une planète habitable.
+        </p>
+      </div>
+    </section>
+
+    <section id="transition">
+      <h2 class="fade-in">
+        7. Les Énergies Renouvelables et la Transition Mondiale
+      </h2>
+      <div class="grid-3">
+        <div class="card glass fade-in">
+          <div class="card-icon">☀️</div>
+          <h3 style="margin-bottom: 1rem; font-size: 1.5rem">
+            Énergies Renouvelables
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Le solaire photovoltaïque et l'éolien connaissent une croissance
+            exponentielle. Leurs coûts ont chuté drastiquement, les rendant
+            souvent plus compétitifs que les centrales à charbon ou à gaz.
+            L'hydroélectricité et la géothermie complètent ce mix.
+          </p>
+        </div>
+        <div class="card glass fade-in" style="transition-delay: 0.1s">
+          <div class="card-icon">🔋</div>
+          <h3 style="margin-bottom: 1rem; font-size: 1.5rem">
+            Stockage et Réseaux
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            Le défi majeur des renouvelables est leur intermittence. Le
+            développement de batteries à grande échelle, le pompage hydraulique
+            et l'émergence de l'hydrogène vert sont cruciaux. Les "Smart Grids"
+            équilibrent l'offre et la demande en temps réel.
+          </p>
+        </div>
+        <div class="card glass fade-in" style="transition-delay: 0.2s">
+          <div class="card-icon">🌍</div>
+          <h3 style="margin-bottom: 1rem; font-size: 1.5rem">
+            Accords Internationaux
+          </h3>
+          <p style="opacity: 0.8; text-align: justify">
+            La transition énergétique mondiale est encadrée par des traités
+            comme l'Accord de Paris (COP21), visant à limiter le réchauffement
+            bien en deçà de 2°C. Cela exige une transformation radicale de nos
+            économies et des investissements massifs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="avenir">
+      <h2 class="fade-in">8. L'Avenir des Énergies Fossiles</h2>
+      <div
+        class="glass fade-in"
+        style="
+          max-width: 900px;
+          margin: 0 auto;
+          text-align: justify;
+          padding: 2rem;
+        "
+      >
+        <p style="margin-bottom: 1.5rem; opacity: 0.9; font-size: 1.1rem">
+          Pour atteindre la neutralité carbone d'ici 2050, l'Agence
+          Internationale de l'Énergie (AIE) est catégorique :
+          <strong
+            >la demande en fossiles doit chuter drastiquement et aucun nouveau
+            projet d'extraction ne doit voir le jour.</strong
+          >
+        </p>
+        <p style="margin-bottom: 1rem; opacity: 0.9; font-size: 1.1rem">
+          Deux grandes voies s'affrontent pour l'avenir :
+        </p>
+        <ul
+          style="
+            list-style-type: none;
+            padding: 0;
+            display: grid;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+          "
+        >
+          <li style="display: flex; gap: 1rem; align-items: flex-start">
+            <span style="font-size: 1.5rem">📉</span>
+            <div>
+              <strong>L'élimination progressive (Phase-out) :</strong> Remplacer
+              massivement les usages fossiles par l'électrification (véhicules
+              électriques, pompes à chaleur, industrie) alimentée par un mix
+              d'énergies décarbonées.
+            </div>
+          </li>
+          <li style="display: flex; gap: 1rem; align-items: flex-start">
+            <span style="font-size: 1.5rem">🕳️</span>
+            <div>
+              <strong>Le captage et stockage du carbone (CCS) :</strong> Une
+              approche consistant à continuer de brûler du gaz ou du charbon,
+              mais en capturant le CO2 à la cheminée pour l'enfouir sous terre.
+              Une technologie qui reste coûteuse et difficile à déployer à
+              grande échelle.
+            </div>
+          </li>
+        </ul>
+        <div
+          style="
+            padding: 1rem;
+            background: rgba(239, 68, 68, 0.1);
+            border-left: 4px solid #ef4444;
+            border-radius: 4px;
+            font-size: 1.1rem;
+          "
+        >
+          <strong>Conclusion :</strong> L'ère des énergies fossiles a permis le
+          développement de notre civilisation moderne, mais son coût
+          environnemental est devenu insoutenable. La transition vers un monde
+          post-carbone n'est plus une option, c'est une nécessité vitale.
+        </div>
+      </div>
+    </section>
+
+    <section id="simulator">
+      <h2 class="fade-in">Simulateur d'Émissions de CO2</h2>
+      <div
+        class="glass fade-in"
+        style="max-width: 900px; margin: 0 auto; text-align: center"
+      >
+        <p style="font-size: 1.1rem; opacity: 0.8">
+          Cliquez sur le bouton ci-dessous pour simuler la combustion de
+          combustibles fossiles et observez l'impact immédiat et cumulatif sur
+          notre environnement global.
+        </p>
+
+        <div class="sim-dashboard">
+          <div style="flex: 1">
+            <div class="sim-stat" id="sim-co2">
+              0 <span>Tonnes de CO2</span>
+            </div>
+          </div>
+          <div style="flex: 1">
+            <div
+              class="sim-stat"
+              id="sim-temp"
+              style="
+                background: linear-gradient(135deg, #ef4444, #f59e0b);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+              "
+            >
+              +0.00°C <span>Augmentation de la Température</span>
+            </div>
+          </div>
+        </div>
+
+        <button
+          id="burn-btn"
+          class="btn"
+          style="
+            background: linear-gradient(135deg, #ef4444, #b91c1c);
+            font-size: 1.2rem;
+            padding: 1.2rem 3rem;
+            box-shadow: 0 10px 25px rgba(239, 68, 68, 0.4);
+          "
+        >
+          Brûler un Combustible Fossile 🔥
+        </button>
+        <div id="sim-warning"></div>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2 class="fade-in">Quiz Interactif : Testez vos connaissances</h2>
+      <div
+        class="glass fade-in"
+        style="
+          max-width: 800px;
+          margin: 0 auto;
+          padding: 3rem;
+          text-align: center;
+        "
+      >
+        <div id="quiz-container">
+          <h3 id="question-text" style="font-size: 1.5rem; margin-bottom: 2rem">
+            Chargement du quiz...
+          </h3>
+          <div
+            id="options-container"
+            style="
+              display: flex;
+              flex-direction: column;
+              gap: 1rem;
+              margin-bottom: 2rem;
+            "
+          >
+            <!-- Options will be injected here by JS -->
+          </div>
+          <div
+            id="quiz-feedback"
+            style="
+              font-weight: bold;
+              font-size: 1.2rem;
+              margin-bottom: 1.5rem;
+              min-height: 1.5rem;
+            "
+          ></div>
+          <button
+            id="next-btn"
+            class="btn"
+            style="display: none; margin: 0 auto"
+          >
+            Question Suivante
+          </button>
+        </div>
+        <div id="quiz-result" style="display: none">
+          <h3 style="font-size: 2rem; margin-bottom: 1rem">Quiz Terminé !</h3>
+          <p id="score-text" style="font-size: 1.5rem; margin-bottom: 2rem"></p>
+          <button
+            id="restart-btn"
+            class="btn"
+            style="
+              background: linear-gradient(
+                135deg,
+                var(--secondary-color),
+                #059669
+              );
+            "
+          >
+            Recommencer
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="map">
+      <h2 class="fade-in">Carte du Monde Interactive</h2>
+      <div
+        class="glass fade-in"
+        style="text-align: center; max-width: 1000px; margin: 0 auto"
+      >
+        <p style="margin-bottom: 2rem; font-size: 1.1rem; opacity: 0.8">
+          Régions présentant la plus forte consommation et production de
+          combustibles fossiles à l'échelle mondiale.
+        </p>
+        <svg
+          viewBox="0 0 800 400"
+          style="
+            width: 100%;
+            height: auto;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 16px;
+            border: 1px solid var(--glass-border);
+          "
+        >
+          <!-- Simplified continents -->
+          <path
+            d="M150,100 Q200,50 250,100 T300,200 T200,300 T100,200 Z"
+            fill="rgba(255,255,255,0.05)"
+            stroke="rgba(255,255,255,0.2)"
+            stroke-width="2"
+          />
+          <path
+            d="M400,80 Q500,30 600,80 T700,200 T500,350 T350,200 Z"
+            fill="rgba(255,255,255,0.05)"
+            stroke="rgba(255,255,255,0.2)"
+            stroke-width="2"
+          />
+
+          <!-- Glowing dots for heavy usage -->
+          <circle
+            cx="200"
+            cy="150"
+            r="10"
+            fill="#ef4444"
+            style="filter: drop-shadow(0 0 10px #ef4444)"
+          >
+            <animate
+              attributeName="r"
+              values="6;14;6"
+              dur="2s"
+              repeatCount="indefinite"
+            />
+            <animate
+              attributeName="opacity"
+              values="1;0.4;1"
+              dur="2s"
+              repeatCount="indefinite"
+            />
+          </circle>
+          <circle
+            cx="550"
+            cy="120"
+            r="10"
+            fill="#ef4444"
+            style="filter: drop-shadow(0 0 10px #ef4444)"
+          >
+            <animate
+              attributeName="r"
+              values="6;14;6"
+              dur="2.5s"
+              repeatCount="indefinite"
+            />
+            <animate
+              attributeName="opacity"
+              values="1;0.4;1"
+              dur="2.5s"
+              repeatCount="indefinite"
+            />
+          </circle>
+          <circle
+            cx="450"
+            cy="180"
+            r="10"
+            fill="#ef4444"
+            style="filter: drop-shadow(0 0 10px #ef4444)"
+          >
+            <animate
+              attributeName="r"
+              values="6;14;6"
+              dur="1.8s"
+              repeatCount="indefinite"
+            />
+            <animate
+              attributeName="opacity"
+              values="1;0.4;1"
+              dur="1.8s"
+              repeatCount="indefinite"
+            />
+          </circle>
+          <text
+            x="200"
+            y="125"
+            fill="white"
+            font-size="14"
+            font-weight="600"
+            text-anchor="middle"
+            style="text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8)"
+          >
+            Amérique du Nord
+          </text>
+          <text
+            x="550"
+            y="95"
+            fill="white"
+            font-size="14"
+            font-weight="600"
+            text-anchor="middle"
+            style="text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8)"
+          >
+            Asie de l'Est
+          </text>
+          <text
+            x="450"
+            y="155"
+            fill="white"
+            font-size="14"
+            font-weight="600"
+            text-anchor="middle"
+            style="text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8)"
+          >
+            Moyen-Orient
+          </text>
+        </svg>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2 class="fade-in">Galerie d'Images</h2>
+      <div class="gallery-grid fade-in">
+        <div class="gallery-item">
+          <img
+            src="https://picsum.photos/seed/oilrig/800/600"
+            alt="Plateforme Pétrolière"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://picsum.photos/seed/coalmine/800/600"
+            alt="Mine de Charbon"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://picsum.photos/seed/pipeline/800/600"
+            alt="Gazoduc"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://picsum.photos/seed/powerplant/800/600"
+            alt="Centrale Électrique"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://picsum.photos/seed/solar/800/600"
+            alt="Panneaux Solaires"
+          />
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/seed/wind/800/600" alt="Éoliennes" />
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div
+        class="glass fade-in"
+        style="text-align: center; max-width: 700px; margin: 0 auto"
+      >
+        <div
+          style="
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            filter: drop-shadow(0 0 15px rgba(59, 130, 246, 0.5));
+          "
+        >
+          📄
+        </div>
+        <h2 style="margin-bottom: 1rem; font-size: 2.5rem">
+          Télécharger les Ressources
+        </h2>
+        <p
+          style="
+            margin-bottom: 2.5rem;
+            font-size: 1.1rem;
+            opacity: 0.8;
+            text-align: justify;
+          "
+        >
+          Obtenez le rapport PDF complet et détaillé sur l'énergie des
+          combustibles fossiles, comprenant toutes les statistiques
+          approfondies, les graphiques analytiques et les références
+          scientifiques utilisées dans ce projet éducatif.
+        </p>
+        <a
+          href="#"
+          class="btn"
+          onclick="alert('Téléchargement du PDF en cours...')"
+          >Télécharger le Rapport PDF</a
+        >
+      </div>
+    </section>
+
+    <section id="author">
+      <div
+        class="glass fade-in"
+        style="max-width: 600px; margin: 0 auto; text-align: center"
+      >
+        <div
+          style="
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(
+              135deg,
+              var(--primary-color),
+              var(--secondary-color)
+            );
+            margin: 0 auto 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 4rem;
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+          "
+        >
+          👨‍🔬
+        </div>
+        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem">
+          Auteur du Projet
+        </h3>
+        <p style="margin-bottom: 2rem; opacity: 0.8; font-size: 1.1rem">
+          Dédié à l'éducation environnementale, à la recherche scientifique et à
+          la sensibilisation du public concernant les transitions énergétiques
+          mondiales et le développement durable.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 1.5rem">
+          <a
+            href="#"
+            style="
+              color: var(--text-color);
+              text-decoration: none;
+              font-weight: 600;
+              opacity: 0.8;
+              transition: opacity 0.3s;
+            "
+            onmouseover="this.style.opacity = 1"
+            onmouseout="this.style.opacity = 0.8"
+            >Twitter</a
+          >
+          <a
+            href="#"
+            style="
+              color: var(--text-color);
+              text-decoration: none;
+              font-weight: 600;
+              opacity: 0.8;
+              transition: opacity 0.3s;
+            "
+            onmouseover="this.style.opacity = 1"
+            onmouseout="this.style.opacity = 0.8"
+            >LinkedIn</a
+          >
+          <a
+            href="#"
+            style="
+              color: var(--text-color);
+              text-decoration: none;
+              font-weight: 600;
+              opacity: 0.8;
+              transition: opacity 0.3s;
+            "
+            onmouseover="this.style.opacity = 1"
+            onmouseout="this.style.opacity = 0.8"
+            >GitHub</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer
+      style="
+        text-align: center;
+        padding: 3rem 2rem;
+        border-top: 1px solid var(--glass-border);
+        margin-top: 4rem;
+        background: rgba(0, 0, 0, 0.2);
+      "
+    >
+      <p style="font-weight: 500">
+        &copy; 2026 Plateforme Éducative sur l'Énergie des Combustibles
+        Fossiles.
+      </p>
+      <p style="font-size: 0.95rem; opacity: 0.6; margin-top: 0.8rem">
+        Sources des données : AIE, GIEC, Our World in Data.
+      </p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox">
+      <img src="" alt="Image Agrandie" />
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
