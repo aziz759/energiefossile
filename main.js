@@ -289,7 +289,4 @@ document.addEventListener("DOMContentLoaded", function () {
       loadQuestion();
     });
   }
-
-  // Initialize quiz
-  loadQuestion();
 });
