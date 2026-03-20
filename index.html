@@ -57,13 +57,6 @@
         <a href="#simulator">Simulateur</a>
         <a href="#gallery">Galerie</a>
       </div>
-      <button
-        id="theme-toggle"
-        class="btn"
-        style="padding: 0.6rem 1.2rem; font-size: 0.9rem"
-      >
-        Changer le thème
-      </button>
     </nav>
 
     <header id="hero">
@@ -871,69 +864,6 @@
       </div>
     </section>
 
-    <section id="quiz">
-      <h2 class="fade-in">Quiz Interactif : Testez vos connaissances</h2>
-      <div
-        class="glass fade-in"
-        style="
-          max-width: 800px;
-          margin: 0 auto;
-          padding: 3rem;
-          text-align: center;
-        "
-      >
-        <div id="quiz-container">
-          <h3 id="question-text" style="font-size: 1.5rem; margin-bottom: 2rem">
-            Chargement du quiz...
-          </h3>
-          <div
-            id="options-container"
-            style="
-              display: flex;
-              flex-direction: column;
-              gap: 1rem;
-              margin-bottom: 2rem;
-            "
-          >
-            <!-- Options will be injected here by JS -->
-          </div>
-          <div
-            id="quiz-feedback"
-            style="
-              font-weight: bold;
-              font-size: 1.2rem;
-              margin-bottom: 1.5rem;
-              min-height: 1.5rem;
-            "
-          ></div>
-          <button
-            id="next-btn"
-            class="btn"
-            style="display: none; margin: 0 auto"
-          >
-            Question Suivante
-          </button>
-        </div>
-        <div id="quiz-result" style="display: none">
-          <h3 style="font-size: 2rem; margin-bottom: 1rem">Quiz Terminé !</h3>
-          <p id="score-text" style="font-size: 1.5rem; margin-bottom: 2rem"></p>
-          <button
-            id="restart-btn"
-            class="btn"
-            style="
-              background: linear-gradient(
-                135deg,
-                var(--secondary-color),
-                #059669
-              );
-            "
-          >
-            Recommencer
-          </button>
-        </div>
-      </div>
-    </section>
-
     <section id="map">
       <h2 class="fade-in">Carte du Monde Interactive</h2>
       <div
@@ -1070,153 +1000,68 @@
       <h2 class="fade-in">Galerie d'Images</h2>
       <div class="gallery-grid fade-in">
         <div class="gallery-item">
-          <img
-            src="https://picsum.photos/seed/oilrig/800/600"
-            alt="Plateforme Pétrolière"
-          />
+          <img src="img/f7am.png" />
         </div>
         <div class="gallery-item">
-          <img
-            src="https://picsum.photos/seed/coalmine/800/600"
-            alt="Mine de Charbon"
-          />
+          <img src="img/gaz1.jpg" />
         </div>
         <div class="gallery-item">
-          <img
-            src="https://picsum.photos/seed/pipeline/800/600"
-            alt="Gazoduc"
-          />
+          <img src="img/Pétrole (Or Noir).png" />
         </div>
         <div class="gallery-item">
-          <img
-            src="https://picsum.photos/seed/powerplant/800/600"
-            alt="Centrale Électrique"
-          />
+          <img src="img/f7am1.png" />
         </div>
         <div class="gallery-item">
-          <img
-            src="https://picsum.photos/seed/solar/800/600"
-            alt="Panneaux Solaires"
-          />
+          <img src="img/gaz.png" />
         </div>
         <div class="gallery-item">
-          <img src="https://picsum.photos/seed/wind/800/600" alt="Éoliennes" />
+          <img src="img/pitrol1.png" />
         </div>
       </div>
     </section>
 
-    <section id="download">
-      <div
-        class="glass fade-in"
-        style="text-align: center; max-width: 700px; margin: 0 auto"
-      >
-        <div
-          style="
-            font-size: 4rem;
-            margin-bottom: 1rem;
-            filter: drop-shadow(0 0 15px rgba(59, 130, 246, 0.5));
-          "
-        >
-          📄
-        </div>
-        <h2 style="margin-bottom: 1rem; font-size: 2.5rem">
-          Télécharger les Ressources
-        </h2>
-        <p
-          style="
-            margin-bottom: 2.5rem;
-            font-size: 1.1rem;
-            opacity: 0.8;
-            text-align: justify;
-          "
-        >
-          Obtenez le rapport PDF complet et détaillé sur l'énergie des
-          combustibles fossiles, comprenant toutes les statistiques
-          approfondies, les graphiques analytiques et les références
-          scientifiques utilisées dans ce projet éducatif.
-        </p>
-        <a
-          href="#"
-          class="btn"
-          onclick="alert('Téléchargement du PDF en cours...')"
-          >Télécharger le Rapport PDF</a
-        >
-      </div>
-    </section>
+    <section id="authors" class="section alt-bg">
+      <h2 class="section-title">Les Auteurs du Projet</h2>
+      <p class="section-desc"></p>
 
-    <section id="author">
-      <div
-        class="glass fade-in"
-        style="max-width: 600px; margin: 0 auto; text-align: center"
-      >
-        <div
-          style="
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            background: linear-gradient(
-              135deg,
-              var(--primary-color),
-              var(--secondary-color)
-            );
-            margin: 0 auto 1.5rem;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 4rem;
-            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
-          "
-        >
-          👨‍🔬
+      <div class="authors-grid">
+        <div class="author-card glass-card reveal">
+          <div class="author-avatar">
+            <i class="fa-solid fa-user-astronaut"></i>
+          </div>
+          <h3>Mohamed Aziz Hajri</h3>
+          <p class="author-role"></p>
+          <p class="author-bio"></p>
+          <div class="author-socials">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
         </div>
-        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem">
-          Auteur du Projet
-        </h3>
-        <p style="margin-bottom: 2rem; opacity: 0.8; font-size: 1.1rem">
-          Dédié à l'éducation environnementale, à la recherche scientifique et à
-          la sensibilisation du public concernant les transitions énergétiques
-          mondiales et le développement durable.
-        </p>
-        <div style="display: flex; justify-content: center; gap: 1.5rem">
-          <a
-            href="#"
-            style="
-              color: var(--text-color);
-              text-decoration: none;
-              font-weight: 600;
-              opacity: 0.8;
-              transition: opacity 0.3s;
-            "
-            onmouseover="this.style.opacity = 1"
-            onmouseout="this.style.opacity = 0.8"
-            >Twitter</a
-          >
-          <a
-            href="#"
-            style="
-              color: var(--text-color);
-              text-decoration: none;
-              font-weight: 600;
-              opacity: 0.8;
-              transition: opacity 0.3s;
-            "
-            onmouseover="this.style.opacity = 1"
-            onmouseout="this.style.opacity = 0.8"
-            >LinkedIn</a
-          >
-          <a
-            href="#"
-            style="
-              color: var(--text-color);
-              text-decoration: none;
-              font-weight: 600;
-              opacity: 0.8;
-              transition: opacity 0.3s;
-            "
-            onmouseover="this.style.opacity = 1"
-            onmouseout="this.style.opacity = 0.8"
-            >GitHub</a
-          >
+
+        <div class="author-card glass-card reveal delay-1">
+          <div class="author-avatar">
+            <i class="fa-solid fa-user-tie"></i>
+          </div>
+          <h3>Rayen Idoudi</h3>
+          <p class="author-role"></p>
+          <p class="author-bio"></p>
+          <div class="author-socials">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="author-card glass-card reveal delay-2">
+          <div class="author-avatar">
+            <i class="fa-solid fa-user-graduate"></i>
+          </div>
+          <h3>Sabri Ben Gharbia</h3>
+          <p class="author-role"></p>
+          <p class="author-bio"></p>
+          <div class="author-socials">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
         </div>
       </div>
     </section>
@@ -1231,11 +1076,10 @@
       "
     >
       <p style="font-weight: 500">
-        &copy; 2026 Plateforme Éducative sur l'Énergie des Combustibles
-        Fossiles.
+        &copy; Plateforme Éducative sur l'Énergie Fossiles.
       </p>
       <p style="font-size: 0.95rem; opacity: 0.6; margin-top: 0.8rem">
-        Sources des données : AIE, GIEC, Our World in Data.
+        BTS Automatisme et Informatique Industrielle 157
       </p>
     </footer>
 
@@ -1247,3 +1091,4 @@
     <script src="main.js"></script>
   </body>
 </html>
+
